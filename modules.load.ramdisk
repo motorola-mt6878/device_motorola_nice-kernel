@@ -96,6 +96,7 @@ mediatek-drm-gateic.ko
 mediatek-drm-panel-drv.ko
 drm_display_helper.ko
 mediatek-drm.ko
+ledtrig-backlight-drm.ko
 aee_rs.ko
 rt4831a_drv.ko
 mmprofile.ko
